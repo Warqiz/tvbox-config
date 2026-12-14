@@ -47,24 +47,6 @@
     },
     {
       "key": "s06",
-      "name": "爱奇艺资源",
-      "type": 1,
-      "api": "https://www.iqiyizyapi.com/api.php/provide/vod/at/json/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s07",
-      "name": "猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod?ac=detail&at=json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s08",
       "name": "最大资源",
       "type": 1,
       "api": "https://api.zuidapi.com/api.php/provide/vod/json?ac=detail&at=json",
@@ -73,7 +55,7 @@
       "filterable": 1
     },
     {
-      "key": "s09",
+      "key": "s07",
       "name": "艾旦 | 采集",
       "type": 1,
       "api": "https://www.lovedan.net/api.php/provide/vod/",
@@ -82,16 +64,7 @@
       "filterable": 1
     },
     {
-      "key": "s10",
-      "name": "创享 | 采集",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s11",
+      "key": "s08",
       "name": "淘片资源",
       "type": 1,
       "api": "http://taopianapi.com/cjapi/mc/vod/json?ac=detail&at=json",
@@ -100,7 +73,7 @@
       "filterable": 1
     },
     {
-      "key": "s12",
+      "key": "s09",
       "name": "巨量资源",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod/at/json/",
@@ -109,7 +82,7 @@
       "filterable": 1
     },
     {
-      "key": "s13",
+      "key": "s10",
       "name": "无尽资源",
       "type": 1,
       "api": "https://api.wujinapi.me/api.php/provide/vod",
@@ -118,16 +91,7 @@
       "filterable": 1
     },
     {
-      "key": "s14",
-      "name": "魔都动漫",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s15",
+      "key": "s11",
       "name": "影视 | 天涯",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
@@ -136,7 +100,7 @@
       "filterable": 1
     },
     {
-      "key": "s16",
+      "key": "s12",
       "name": "魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -145,7 +109,7 @@
       "filterable": 1
     },
     {
-      "key": "s17",
+      "key": "s13",
       "name": "360点播",
       "type": 1,
       "api": "https://360zy.com/api.php/provide/vod?ac=detail&at=json",
@@ -154,7 +118,7 @@
       "filterable": 1
     },
     {
-      "key": "s18",
+      "key": "s14",
       "name": "虎牙资源",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8?ac=detail&at=json",
@@ -163,7 +127,7 @@
       "filterable": 1
     },
     {
-      "key": "s19",
+      "key": "s15",
       "name": "百度资源",
       "type": 1,
       "api": "https://api.apibdzy.com/api.php/provide/vod?ac=detail&at=json",
@@ -172,7 +136,7 @@
       "filterable": 1
     },
     {
-      "key": "s20",
+      "key": "s16",
       "name": "api",
       "type": 1,
       "api": "https://api.niuniuzy.me/api.php/provide/vod/",
@@ -181,7 +145,7 @@
       "filterable": 1
     },
     {
-      "key": "s21",
+      "key": "s17",
       "name": "yayazy2",
       "type": 1,
       "api": "https://yayazy2.com/api.php/provide/vod/",
@@ -190,7 +154,7 @@
       "filterable": 1
     },
     {
-      "key": "s22",
+      "key": "s18",
       "name": "zuida",
       "type": 1,
       "api": "https://zuida.xyz/api.php/provide/vod/",
@@ -199,7 +163,7 @@
       "filterable": 1
     },
     {
-      "key": "s23",
+      "key": "s19",
       "name": "❤ckzy",
       "type": 1,
       "api": "https://ckzy.me/api.php/provide/vod/",
@@ -208,7 +172,7 @@
       "filterable": 1
     },
     {
-      "key": "s24",
+      "key": "s20",
       "name": "非凡资源",
       "type": 1,
       "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/json/",
@@ -217,7 +181,7 @@
       "filterable": 1
     },
     {
-      "key": "s25",
+      "key": "s21",
       "name": "采集",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod",
@@ -226,7 +190,16 @@
       "filterable": 1
     },
     {
-      "key": "s26",
+      "key": "s22",
+      "name": "闪电资源┃刺桐",
+      "type": 1,
+      "api": "http://sdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "s23",
       "name": "红牛资源",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod?ac=detail&at=json",
@@ -235,7 +208,7 @@
       "filterable": 1
     },
     {
-      "key": "s27",
+      "key": "s24",
       "name": "金鹰 | 采集",
       "type": 1,
       "api": "https://jyzyapi.com/api.php/provide/vod/",
@@ -244,25 +217,7 @@
       "filterable": 1
     },
     {
-      "key": "s28",
-      "name": "🥑┃量子┃资源",
-      "type": 1,
-      "api": "https://lzizy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s29",
-      "name": "极速资源",
-      "type": 1,
-      "api": "https://jszyapi.com/api.php/provide/vod/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s30",
+      "key": "s25",
       "name": "光速资源",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod?ac=detail&at=json",
@@ -271,7 +226,7 @@
       "filterable": 1
     },
     {
-      "key": "s31",
+      "key": "s26",
       "name": "hhzyapi",
       "type": 1,
       "api": "https://hhzyapi.com/api.php/provide/vod/",
@@ -280,7 +235,7 @@
       "filterable": 1
     },
     {
-      "key": "s32",
+      "key": "s27",
       "name": "🍀┃天堂┃资源",
       "type": 1,
       "api": "https://api.dyttcj.com/api.php/provide/vod",
@@ -289,7 +244,7 @@
       "filterable": 1
     },
     {
-      "key": "s33",
+      "key": "s28",
       "name": "U酷资源┃刺桐",
       "type": 1,
       "api": "https://api.ukuapi88.com/api.php/provide/vod/",
@@ -298,28 +253,10 @@
       "filterable": 1
     },
     {
-      "key": "s34",
-      "name": "🍀非凡资源",
-      "type": 1,
-      "api": "http://ffzy5.tv/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s35",
+      "key": "s29",
       "name": "建安资源",
       "type": 1,
       "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s36",
-      "name": "caiji",
-      "type": 1,
-      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/json/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -439,6 +376,81 @@
     {
       "name": "YueChan直播",
       "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "FreeTV",
+      "url": "https://freetv.us.ci/live.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "Kimentanm",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "BigBigGrandG",
+      "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "iptv-org全球",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "epg.pw香港",
+      "url": "https://epg.pw/test_channels_hong_kong.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "epg.pw澳门",
+      "url": "https://epg.pw/test_channels_macau.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "epg.pw台湾",
+      "url": "https://epg.pw/test_channels_taiwan.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "epg.pw新加坡",
+      "url": "https://epg.pw/test_channels_singapore.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "epg.pw马来",
+      "url": "https://epg.pw/test_channels_malaysia.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "iptv-org台湾",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "Free-TV全球",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "虎牙一起看",
+      "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "斗鱼一起看",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "YY轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "哔哩哔哩直播",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
       "ua": "okhttp/3.15"
     }
   ],
