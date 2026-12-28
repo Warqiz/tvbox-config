@@ -164,15 +164,6 @@
     },
     {
       "key": "s19",
-      "name": "非凡资源",
-      "type": 1,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/json/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s20",
       "name": "采集",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod",
@@ -181,7 +172,7 @@
       "filterable": 1
     },
     {
-      "key": "s21",
+      "key": "s20",
       "name": "闪电资源┃刺桐",
       "type": 1,
       "api": "http://sdzyapi.com/api.php/provide/vod/",
@@ -190,7 +181,7 @@
       "filterable": 1
     },
     {
-      "key": "s22",
+      "key": "s21",
       "name": "爱奇艺资源┃刺桐",
       "type": 1,
       "api": "https://iqiyizyapi.com/api.php/provide/vod/",
@@ -199,7 +190,7 @@
       "filterable": 1
     },
     {
-      "key": "s23",
+      "key": "s22",
       "name": "魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -208,10 +199,19 @@
       "filterable": 1
     },
     {
-      "key": "s24",
+      "key": "s23",
       "name": "暴风 | 采集",
       "type": 1,
       "api": "https://apibfzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "s24",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/json/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -293,15 +293,6 @@
       "name": "极速 | 采集",
       "type": 1,
       "api": "https://jszyapicj.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "s34",
-      "name": "建安资源",
-      "type": 1,
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
